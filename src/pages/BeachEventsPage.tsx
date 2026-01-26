@@ -98,9 +98,16 @@ export default function BeachEventsPage() {
                     <div className="w-2 h-2 rounded-full bg-emerald-200" />
                   </div>
                   <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-full bg-emerald-200 flex items-center justify-center">
-                      <span className="text-xs">⚙</span>
-                    </div>
+                    <motion.button
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="px-3 py-1 bg-emerald-400 rounded-full flex items-center justify-center"
+                    >
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M12 1v6m0 6v6m5.2-13.2l-4.2 4.2m0 6l4.2 4.2M23 12h-6m-6 0H1m18.2 5.2l-4.2-4.2m0-6l4.2-4.2"/>
+                      </svg>
+                    </motion.button>
                     <motion.button
                       whileHover={{ x: 3 }}
                       className="px-3 py-1 bg-white rounded-full text-xs font-medium"
